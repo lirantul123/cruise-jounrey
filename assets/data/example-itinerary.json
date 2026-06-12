@@ -1,0 +1,51 @@
+{
+  "id": "custom-example",
+  "tripName": "Baltic Sea Discovery",
+  "description": "Example custom itinerary — copy this format to create your own cruises.",
+  "stops": [
+    {
+      "name": "Copenhagen",
+      "lat": 55.6761,
+      "lng": 12.5683,
+      "estimatedArrival": "2026-08-01T08:00:00Z",
+      "estimatedDeparture": "2026-08-01T18:00:00Z"
+    },
+    {
+      "name": "Stockholm",
+      "lat": 59.3293,
+      "lng": 18.0686,
+      "estimatedArrival": "2026-08-03T07:00:00Z",
+      "estimatedDeparture": "2026-08-03T17:00:00Z"
+    },
+    {
+      "name": "Helsinki",
+      "lat": 60.1699,
+      "lng": 24.9384,
+      "estimatedArrival": "2026-08-04T09:00:00Z",
+      "estimatedDeparture": "2026-08-04T18:00:00Z"
+    },
+    {
+      "name": "Tallinn",
+      "lat": 59.4370,
+      "lng": 24.7536,
+      "estimatedArrival": "2026-08-05T08:00:00Z",
+      "estimatedDeparture": "2026-08-05T16:00:00Z"
+    }
+  ],
+  "routePath": [
+    { "lat": 55.6761, "lng": 12.5683 },
+    { "lat": 57.0, "lng": 14.0 },
+    { "lat": 59.3293, "lng": 18.0686 },
+    { "lat": 59.8, "lng": 21.0 },
+    { "lat": 60.1699, "lng": 24.9384 },
+    { "lat": 59.8, "lng": 24.5 },
+    { "lat": 59.4370, "lng": 24.7536 }
+  ],
+  "region": {
+    "name": "Baltic Sea",
+    "bounds": {
+      "ne": { "lat": 61.0, "lng": 26.0 },
+      "sw": { "lat": 54.0, "lng": 10.0 }
+    }
+  }
+}

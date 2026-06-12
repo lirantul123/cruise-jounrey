@@ -1,0 +1,66 @@
+{
+  "id": "mediterranean",
+  "tripName": "Western Mediterranean Cruise",
+  "description": "Classic Mediterranean route through Spain, France, and Italy.",
+  "stops": [
+    {
+      "name": "Barcelona",
+      "lat": 41.3874,
+      "lng": 2.1686,
+      "estimatedArrival": "2026-07-01T07:00:00Z",
+      "estimatedDeparture": "2026-07-01T18:00:00Z",
+      "description": "Gaudí architecture and Gothic Quarter"
+    },
+    {
+      "name": "Marseille",
+      "lat": 43.2965,
+      "lng": 5.3698,
+      "estimatedArrival": "2026-07-02T08:00:00Z",
+      "estimatedDeparture": "2026-07-02T17:00:00Z",
+      "description": "Old Port and Calanques National Park"
+    },
+    {
+      "name": "Civitavecchia",
+      "lat": 42.0934,
+      "lng": 11.7964,
+      "estimatedArrival": "2026-07-03T07:30:00Z",
+      "estimatedDeparture": "2026-07-03T19:00:00Z",
+      "description": "Gateway to Rome"
+    },
+    {
+      "name": "Naples",
+      "lat": 40.8518,
+      "lng": 14.2681,
+      "estimatedArrival": "2026-07-04T08:00:00Z",
+      "estimatedDeparture": "2026-07-04T17:00:00Z",
+      "description": "Pompeii, Vesuvius, and Amalfi Coast"
+    },
+    {
+      "name": "Palermo",
+      "lat": 38.1157,
+      "lng": 13.3615,
+      "estimatedArrival": "2026-07-05T09:00:00Z",
+      "estimatedDeparture": "2026-07-05T18:00:00Z",
+      "description": "Sicilian capital with Arab-Norman heritage"
+    }
+  ],
+  "routePath": [
+    { "lat": 41.3874, "lng": 2.1686 },
+    { "lat": 41.0, "lng": 3.5 },
+    { "lat": 42.0, "lng": 4.5 },
+    { "lat": 43.2965, "lng": 5.3698 },
+    { "lat": 42.5, "lng": 8.0 },
+    { "lat": 42.0934, "lng": 11.7964 },
+    { "lat": 41.5, "lng": 13.0 },
+    { "lat": 40.8518, "lng": 14.2681 },
+    { "lat": 39.5, "lng": 14.0 },
+    { "lat": 38.1157, "lng": 13.3615 }
+  ],
+  "region": {
+    "name": "Western Mediterranean",
+    "bounds": {
+      "ne": { "lat": 44.5, "lng": 15.5 },
+      "sw": { "lat": 37.0, "lng": 1.5 }
+    }
+  }
+}
